@@ -1,4 +1,4 @@
-The file structure of the repository is as follows with *" folders denoting folders that are the build's expected outputs.
+The file structure of the repository is as follows with "*" folders denoting folders that are the build's expected outputs.
 
 
 ```
